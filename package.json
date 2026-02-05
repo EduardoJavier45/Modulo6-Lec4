@@ -1,0 +1,21 @@
+{
+  "name": "centro-eventos-vue3",
+  "version": "1.0.0",
+  "description": "Mini-app Centro de Eventos con Vue 3 - Demostración de eventos y modificadores",
+  "type": "module",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File dev.ps1",
+    "serve": "python -m http.server 8080"
+  },
+  "keywords": [
+    "vue3",
+    "eventos",
+    "modificadores",
+    "composition-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "vue": "^3.4.0"
+  }
+}
